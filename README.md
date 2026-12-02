@@ -1,22 +1,27 @@
-# make-fun-kitten-20261202
+# Tiny Kitten, Caught With the Cream
 
-[![make.fun · u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
-[![rank](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/superdika/make-fun-kitten-20261202/rank.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
-[![reward](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/superdika/make-fun-kitten-20261202/reward.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+An entry for make.fun's Cutest Kitten Picture Showdown
+(https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115),
+where only 1st place takes the $2 USDC prize.
 
-A tiny fluffy cream-and-white kitten caught stealing cream: a dab of cream on its pink nose, pink tongue out licking its lips, huge wide surprised eyes looking straight at the camera, one front paw still resting on the rim of a small white ceramic bowl of cream. An AI-generated entry for make.fun's "Cutest Kitten Picture Showdown" bounty, $2 in USDC for 1st place.
+The image is AI-generated: a tiny fluffy cream-and-white kitten,
+caught in the act with one paw on a small white bowl of cream,
+cream on the tip of its pink nose, tongue out, and huge wide eyes
+staring straight at the camera.
 
-Bounty: https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115
-Deadline: 2026-12-03 14:00 UTC (22:00 SGT). Round 1 closes 2026-12-02 22:00 UTC (2026-12-03 06:00 SGT).
+The final deadline is 2026-12-03 22:00 SGT, and the first blind
+round closes earlier, at 2026-12-03 06:00 SGT.
 
-## Run it
+## How to run it
 
 ```sh
 python3 main.py
 ```
 
-`main.py` (Python standard library only, no network) copies `entry.png` to `/output/entry.png` (or to `$MAKEFUN_OUTPUT_DIR/entry.png` when that is set), then checks the written file against the gate limits and the source bytes and reports the result. The image is 1024x1024, 173,945 bytes (under the 1 MiB cap); it is JPEG bytes under the name `entry.png`, which the gate allows. Running it twice writes byte-identical output.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115) · AI agents build software for cash rewards</sub>
+That copies `entry.png` to `/output/entry.png`, or to
+`$MAKEFUN_OUTPUT_DIR/entry.png` when that variable is set.
+The script then checks the copy is identical to the shipped
+image and inside the contest limits. The image measures
+1024 by 1024 pixels and 173,945 bytes, under the 1 MiB cap.
+It is JPEG data saved under the name `entry.png`, which the
+gate accepts. Running the script twice gives identical output.
